@@ -38,4 +38,4 @@ Most of my professional code is in private company repositories.
 
 ## Languages
 
-Portuguese (native) · English (C2) · Spanish (intermediate)
+Portuguese (native) · English (B1) · Spanish (intermediate)
