@@ -1,6 +1,4 @@
-# Mauricio Santos
-
-**Senior Full Stack .NET Developer** · C# · .NET · Angular · Microservices
+<img src="cena.svg" width="100%" alt="Mauricio Santos, Senior Full Stack .NET Developer. Animated scene: orders travel on conveyor belts through an API, a queue, a .NET service and a database.">
 
 Based in Caxias do Sul, Brazil (UTC-3). Open to remote roles.
 
