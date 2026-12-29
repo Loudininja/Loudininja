@@ -19,6 +19,18 @@ I build REST APIs, microservices and web applications, and I help move legacy sy
 
 ## Projects
 
+**[Order management API](https://github.com/Loudininja/order-management-api)**
+Order API and shipping service that communicate through RabbitMQ events. .NET 10, PostgreSQL, DDD, CQRS, the outbox pattern, and integration tests with real containers.
+
+**[Kanban board](https://github.com/Loudininja/kanban-board)** · [live demo](https://loudininja.github.io/kanban-board/)
+Drag and drop with mouse, touch and keyboard, and work-in-progress limits. TypeScript, no framework.
+
+**[Help desk](https://github.com/Loudininja/help-desk)** · [live demo](https://loudininja.github.io/help-desk/)
+Ticket queue, conversation, service deadlines and history. TypeScript, no framework.
+
+**[Portal IT](https://github.com/Loudininja/portal-it)** · [live demo](https://loudininja.github.io/portal-it/) (user `admin`, password `admin`)
+Company portal with an animated sign-in page and interactive 3D scenes. TypeScript and Three.js.
+
 **[Hangar House](https://github.com/Loudininja/HangarHouseProject)** · [live demo](https://hangarhouse.netlify.app)
 Prototype of a management system for aircraft maintenance shops: aircraft, maintenance records, customers, notifications and reports. Built with React, TypeScript and Tailwind CSS, using sample data.
 
